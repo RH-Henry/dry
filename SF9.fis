@@ -1,0 +1,73 @@
+[System]
+Name='SF9'
+Type='mamdani'
+Version=2.0
+NumInputs=3
+NumOutputs=1
+NumRules=27
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='Danger_animaux'
+Range=[0 1]
+NumMFs=3
+MF1='Danger_faible':'trapmf',[0 0 0.3333 0.3333]
+MF2='Danger_modere':'trapmf',[0.3333 0.3333 0.6667 0.6667]
+MF3='Danger_eleve':'trapmf',[0.6667 0.6667 1 1]
+
+[Input2]
+Name='Part_industrie'
+Range=[0 100]
+NumMFs=3
+MF1='Part_faible':'trapmf',[0 0 5 10]
+MF2='Part_moyenne':'trimf',[5 10 15]
+MF3='Part_importante':'trapmf',[10 15 100 100]
+
+[Input3]
+Name='Danger_cultures'
+Range=[0 1]
+NumMFs=3
+MF1='Danger_faible':'trapmf',[-0.375 0 0.25 0.4]
+MF2='Danger_moyen':'trapmf',[0.125 0.4583 0.5417 0.875]
+MF3='Danger_eleve':'trapmf',[0.6 0.75 1 1.375]
+
+[Output1]
+Name='Impact'
+Range=[0 1]
+NumMFs=3
+MF1='Faible':'trimf',[-0.416666666666667 0 0.416666666666667]
+MF2='Moyen':'trimf',[0.0833333333333333 0.5 0.916666666666667]
+MF3='Grand':'trimf',[0.583333333333333 1 1.41666666666667]
+
+[Rules]
+1 1 1, 1 (1) : 1
+2 1 1, 1 (1) : 1
+3 1 1, 2 (1) : 1
+1 2 1, 1 (1) : 1
+2 2 1, 2 (1) : 1
+3 2 1, 3 (1) : 1
+1 3 1, 2 (1) : 1
+2 3 1, 3 (1) : 1
+3 3 1, 3 (1) : 1
+1 1 2, 1 (1) : 1
+2 1 2, 2 (1) : 1
+3 1 2, 3 (1) : 1
+1 2 2, 2 (1) : 1
+2 2 2, 2 (1) : 1
+3 2 2, 3 (1) : 1
+1 3 2, 3 (1) : 1
+2 3 2, 3 (1) : 1
+3 3 2, 3 (1) : 1
+1 1 3, 3 (1) : 1
+2 1 3, 3 (1) : 1
+3 1 3, 3 (1) : 1
+1 2 3, 3 (1) : 1
+2 2 3, 3 (1) : 1
+3 2 3, 3 (1) : 1
+1 3 3, 3 (1) : 1
+2 3 3, 3 (1) : 1
+3 3 3, 3 (1) : 1
