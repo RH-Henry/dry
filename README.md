@@ -1,6 +1,6 @@
 # dry
 
-Fuzzy inference system files (`.fis`) and standalone zero-dependency Python 3 simulator for our SY10 fuzzy drought decision-support prototype.
+Fuzzy inference system files (`.fis`) and Python code for our SY10 fuzzy drought decision-support prototype.
 
 > **Copyright note:** For copyright reasons (as the original MATLAB script was partly adapted from SY10 lab material), the MATLAB `.m` file has intentionally not been kept in this public repository. The standalone Python 3 reimplementation (`projet_SY10_secheresse.py`) was written from scratch and is designed to behave identically, directly parsing `SF6.fis`–`SF10.fis`.
 
